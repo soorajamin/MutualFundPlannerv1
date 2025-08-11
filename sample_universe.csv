@@ -1,0 +1,11 @@
+symbol,name,asset_type,market
+VTI,Vanguard Total Stock Market ETF,ETF,NYSE
+VOO,Vanguard S&P 500 ETF,ETF,NYSE
+BND,Vanguard Total Bond Market ETF,ETF,NYSE
+GLD,SPDR Gold Shares,ETF,NYSE
+RELIANCE.NS,Reliance Industries,Equity,NSE
+TCS.NS,Tata Consultancy Services,Equity,NSE
+INFY.NS,Infosys Limited,Equity,NSE
+IVV,iShares Core S&P 500 ETF,ETF,NYSE
+VEA,Vanguard FTSE Developed Markets ETF,ETF,NYSE
+VWO,Vanguard FTSE Emerging Markets ETF,ETF,NYSE
